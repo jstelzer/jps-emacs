@@ -30,6 +30,7 @@
     jps-lang-rust     ; Rust (rust-mode, cargo, rust-analyzer)
     jps-lang-python   ; Python (uv, basedpyright, ruff)
     jps-swift         ; Swift (swift-mode, sourcekit-lsp, swift-format)
+    jps-bash          ; bash.el: Lisp compiled to Bash (.bel, Org Babel)
 
     ;; Debugging layer
     jps-debug         ; DAP for Go, Rust, Python

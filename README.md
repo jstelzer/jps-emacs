@@ -225,6 +225,7 @@ brew install 1password-cli # macOS
     │   ├── jps-lang-go.el           # Go support (gopls, delve, staticcheck)
     │   ├── jps-lang-rust.el         # Rust support (rust-analyzer, cargo)
     │   ├── jps-lang-python.el       # Python support (uv, basedpyright, ruff)
+    │   ├── jps-bash.el              # bash.el: Lisp compiled to Bash
     │   ├── jps-debug.el             # DAP debugging (Go/Rust/Python)
     │   ├── jps-rest.el              # REST client & API tools
     │   ├── jps-db.el                # Databases (clutch: PostgreSQL, SQLite)
@@ -513,6 +514,24 @@ or prompts when unset):
   `M-x clutch-query-sqlite-file` Console on a SQLite file
   `C-c C-c` (in a console)       Run region or statement at point
   `C-c ?` (in a console)         Main menu
+
+------------------------------------------------------------------------
+
+### bash.el
+
+[bash.el](https://github.com/jstelzer/neverlight-bash.el) compiles
+S-expressions into standalone, ShellCheck-clean Bash.  Write `foo.bel`;
+the emitted `foo.sh` needs neither Emacs nor bash.el to run.
+
+  Key / command                  Action
+  ------------------------------ -----------------------------------
+  `C-c C-c` (in a `.bel` file)   Show the compiled output
+  `C-c C-r` (in a `.bel` file)   Compile and run
+  `C-c C-k` (in a `.bel` file)   Compile to `foo.sh`, executable
+  `M-x bash-compile-file`        Compile any `.bel` file
+
+Org Babel blocks use the language `bash-el` (header args `:var`,
+`:backend brainfuck`, `:emit yes`).
 
 ------------------------------------------------------------------------
 
