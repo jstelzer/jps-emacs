@@ -39,8 +39,7 @@
   "Open Magit status in the project."
   (interactive)
   (if (require 'magit nil t)
-      (let ((default-directory (jps--project-root)))
-        (magit-status-setup-buffer default-directory))
+      (magit-status (jps--project-root))
     (user-error "Magit not installed")))
 
 ;;; ============================================================================
