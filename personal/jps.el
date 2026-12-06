@@ -22,7 +22,6 @@
     ;; IDE layer - development environment
     jps-lsp           ; Eglot base (needs jps-core)
     jps-ui            ; Vertico, consult, embark, treemacs, which-key
-    jps-agent-shell   ; Cloud agents (Claude, Codex, Gemini) over ACP
     jps-herdr         ; Herdr: herdr-core agents/terminals (neverlight-herdr.el)
     jps-tools         ; Magit, git-gutter, docker, etc.
 
