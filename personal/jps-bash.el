@@ -18,7 +18,7 @@
 (require 'use-package)
 
 (use-package bash
-  :straight (:type git :host github :repo "jstelzer/neverlight-bash.el")
+  :straight (:type git :host github :repo "jstelzer/neverlight-bash.el" :protocol ssh)
   :mode ("\\.bel\\'" . bash-source-mode)
   :commands (bash-compile-buffer bash-run-buffer bash-compile-file))
 
