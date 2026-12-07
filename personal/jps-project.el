@@ -35,18 +35,11 @@
   (let ((default-directory (jps--project-root)))
     (consult-ripgrep default-directory)))
 
-(defun jps-project-agent-shell ()
-  "Open an agent-shell in the project root."
-  (interactive)
-  (let ((default-directory (jps--project-root)))
-    (agent-shell)))
-
 (defun jps-project-magit ()
   "Open Magit status in the project."
   (interactive)
   (if (require 'magit nil t)
-      (let ((default-directory (jps--project-root)))
-        (magit-status-setup-buffer default-directory))
+      (magit-status (jps--project-root))
     (user-error "Magit not installed")))
 
 ;;; ============================================================================
@@ -173,7 +166,6 @@ Uses `jps-project-deploy-command' from the project's dir-locals if set."
 
 ;; Bind under C-x p …
 (define-key project-prefix-map (kbd "R") #'jps-project-ripgrep)
-(define-key project-prefix-map (kbd "S") #'jps-project-agent-shell)
 (define-key project-prefix-map (kbd "M") #'jps-project-magit)
 (define-key project-prefix-map (kbd "T") #'jps-project-test)
 (define-key project-prefix-map (kbd "B") #'jps-project-build)

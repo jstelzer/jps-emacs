@@ -1,14 +1,12 @@
 ;;; jps-tools.el --- External development tools integration -*- lexical-binding: t -*-
 ;;; Commentary:
 ;; Integrations for various development tools:
-;; - agent-shell (LLM-powered terminal)
 ;; - magit (git interface)
 ;; - git-gutter (show git diff in gutter)
 ;; - deadgrep (fast grep)
 ;; - docker (container management)
 ;; - multiple-cursors (edit multiple locations)
 ;; - markdown-mode (markdown editing)
-;; - claude-code-ide (AI assistant)
 ;;; Code:
 
 (require 'use-package)
@@ -17,9 +15,7 @@
 ;;; External Tools Integration
 ;;; ============================================================================
 
-;; Agent-shell is loaded via jps-agent-shell.el
-;; Keep ghostel as optional fallback for non-LLM terminal sessions
-;; (libghostty-vt based; native module auto-downloads on first use)
+;; Terminal (libghostty-vt based; native module auto-downloads on first use)
 (use-package ghostel :straight t :defer t)
 
 (use-package magit :straight t
@@ -56,13 +52,6 @@
   :commands (ridiculous-coding-mode
              global-ridiculous-coding-mode
              ridiculous-coding-set-intensity))
-
-(use-package claude-code-ide
-  :straight (:type git :host github :repo "manzaltu/claude-code-ide.el")
-  :bind ("C-c C-'" . claude-code-ide-menu)
-  :config
-  (setq claude-code-ide-terminal-backend 'ghostel)
-  (claude-code-ide-emacs-tools-setup))
 
 (use-package justl
   :ensure t)

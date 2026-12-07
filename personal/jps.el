@@ -22,7 +22,7 @@
     ;; IDE layer - development environment
     jps-lsp           ; Eglot base (needs jps-core)
     jps-ui            ; Vertico, consult, embark, treemacs, which-key
-    jps-agent-shell   ; Cloud agents (Claude, Codex, Gemini) over ACP
+    jps-herdr         ; Herdr: herdr-core agents/terminals (neverlight-herdr.el)
     jps-tools         ; Magit, git-gutter, docker, etc.
 
     ;; Language support layer
@@ -30,6 +30,7 @@
     jps-lang-rust     ; Rust (rust-mode, cargo, rust-analyzer)
     jps-lang-python   ; Python (uv, basedpyright, ruff)
     jps-swift         ; Swift (swift-mode, sourcekit-lsp, swift-format)
+    jps-bash          ; bash.el: Lisp compiled to Bash (.bel, Org Babel)
 
     ;; Debugging layer
     jps-debug         ; DAP for Go, Rust, Python

@@ -79,9 +79,11 @@
 (use-package websocket
   :straight t)
 
+;; Vendored in site-lisp/; built-in stops straight cloning emacs-web-server
+;; for org-roam-ui's dependency.
 (use-package simple-httpd
-  :straight t
-  :ensure nil)  ; Don't try to load "simple-httpd" feature - it doesn't exist
+  :straight (simple-httpd :type built-in)
+  :defer t)
 
 (use-package f
   :straight t)
