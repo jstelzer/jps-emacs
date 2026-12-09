@@ -16,7 +16,7 @@
 ;; Emacs <29 compat: some packages (e.g. project.el from MELPA) call this.
 ;; Pick font + size (family must be installed on your system)
 (setq package-enable-at-startup nil)
-(set-face-attribute 'default nil :family "MesloLGS NF" :height 160)
+(set-face-attribute 'default nil :family "MesloLGS Nerd Font" :height 160)
 (unless (fboundp 'define-completion-category)
   (defun define-completion-category (&rest _args) nil))
 (defvar bootstrap-version)

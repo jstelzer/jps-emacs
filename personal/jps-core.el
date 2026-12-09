@@ -87,7 +87,7 @@
 ;; Basic UI settings
 (when (display-graphic-p)
   (tool-bar-mode -1)
-  (set-face-attribute 'default nil :family "MesloLGS NF" :height 120))
+  (set-face-attribute 'default nil :family "MesloLGS Nerd Font" :height 120))
 
 ;; Start server only in interactive mode
 (unless noninteractive (server-start))
@@ -303,7 +303,7 @@ through the usual `enable-local-variables' prompt."
 
 ;; Final transparency and font setup
 ;(jps-toggle-transparency)
-(set-face-attribute 'default nil :family "MesloLGS NF" :height 160)
+(set-face-attribute 'default nil :family "MesloLGS Nerd Font" :height 160)
 (set-fontset-font
  t
  'symbol
